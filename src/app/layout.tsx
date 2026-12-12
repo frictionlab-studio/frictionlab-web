@@ -45,13 +45,11 @@ export const metadata: Metadata = {
     "FrictionLab",
     "artificial intelligence",
   ],
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
     title: `${siteConfig.name} — ${siteConfig.tagline}`,
     description: siteConfig.description,
-    url: siteConfig.url,
     locale: "en_US",
   },
   twitter: {
