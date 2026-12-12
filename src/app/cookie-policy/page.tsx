@@ -3,12 +3,30 @@ import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { Prose } from "@/components/ui/Prose";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Cookie Policy",
   description:
     "How FrictionLab uses cookies and similar technologies, and how you can manage them.",
   alternates: { canonical: "/cookie-policy" },
+  openGraph: {
+    type: "website",
+    siteName: siteConfig.name,
+    locale: "en_US",
+    title: `Cookie Policy — ${siteConfig.name}`,
+    description:
+      "How FrictionLab uses cookies and similar technologies, and how you can manage them.",
+    url: "/cookie-policy",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} — ${siteConfig.tagline}`,
+      },
+    ],
+  },
   robots: { index: true, follow: true },
 };
 

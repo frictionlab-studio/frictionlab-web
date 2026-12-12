@@ -9,7 +9,7 @@ export const siteConfig = {
   description:
     "FrictionLab is an AI-first venture studio building AI agents, SaaS products, and automation systems. We reduce friction between ideas, automation, and execution.",
   // Public production URL. Override with NEXT_PUBLIC_SITE_URL in .env.local.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://frictionlabai.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.frictionlabai.com",
 } as const;
 
 // Primary navigation links shared by the Navbar and Footer.

@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   },
   description:
     "FrictionLab is a solo-founder AI venture studio based in Bangladesh, building and operating a growing portfolio of AI SaaS products you can subscribe to today.",
+  alternates: { canonical: "/" },
   openGraph: {
     title: "FrictionLab — Solo-Built AI Venture Studio, Bangladesh",
     description:

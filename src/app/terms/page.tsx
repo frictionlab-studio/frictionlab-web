@@ -3,12 +3,30 @@ import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { Markdown } from "@/components/ui/Markdown";
 import { readLegalDoc } from "@/lib/legal";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
     "The terms that govern your use of FrictionLab LLC software products and websites.",
   alternates: { canonical: "/terms" },
+  openGraph: {
+    type: "website",
+    siteName: siteConfig.name,
+    locale: "en_US",
+    title: `Terms of Service — ${siteConfig.name}`,
+    description:
+      "The terms that govern your use of FrictionLab LLC software products and websites.",
+    url: "/terms",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} — ${siteConfig.tagline}`,
+      },
+    ],
+  },
   robots: { index: true, follow: true },
 };
 
