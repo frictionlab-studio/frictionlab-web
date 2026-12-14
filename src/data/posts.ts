@@ -31,6 +31,161 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "dental-website-mistakes",
+    title: "Dental Website Mistakes That Cost Implant Patients",
+    excerpt:
+      "Seven dental website mistakes that make cosmetic and implant patients leave before they call, and a 10-minute phone check you can run tonight.",
+    metaDescription:
+      "Seven dental website mistakes that make cosmetic and implant patients leave before they call, and a 10-minute phone check you can run tonight.",
+    categorySlug: "startup-building",
+    author: "Talukder Abir Hasan",
+    date: "2026-12-14",
+    content: [
+      {
+        type: "paragraph",
+        text: "Someone researching dental implants does not book on a whim. They read and compare, then come back days or weeks later. A full-arch case or a set of veneers is a large, considered purchase, and most of that research happens on a phone, often in the evening, long before the first call to your office.",
+      },
+      {
+        type: "paragraph",
+        text: "That makes your website the first consultation. If it is slow or hard to act on, the patient does not complain. They go back to the search results and tap the next practice.",
+      },
+      {
+        type: "paragraph",
+        text: "Here are the dental website mistakes we see most often on cosmetic and implant practice sites, and how to check for each one yourself.",
+      },
+      { type: "heading", text: "1. The phone number is not tappable on mobile" },
+      {
+        type: "paragraph",
+        text: "On a phone, a patient should be able to tap your number and start a call. If the number is an image, sits only in the footer, or is plain text that does not open the dialer, you are asking the patient to copy it by hand. Many won't bother.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: open your site on your phone and tap the number in the header. It should open the dialer with your number filled in.",
+      },
+      { type: "heading", text: "2. The site is slow on a phone" },
+      {
+        type: "paragraph",
+        text: "Older practice sites often carry large uncompressed photos and plugins nobody remembers installing. On office Wi-Fi the site feels fine. On a patient's mobile connection it can take long enough that they give up.",
+      },
+      {
+        type: "paragraph",
+        text: "Speed also affects search. Google mainly uses the mobile version of a site for indexing and ranking, so a slow, clumsy mobile site works against you twice.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: run your homepage through Google's free PageSpeed Insights tool and look at the mobile result, not the desktop one.",
+      },
+      { type: "heading", text: "3. Implant and cosmetic pages say nothing useful" },
+      {
+        type: "paragraph",
+        text: "A page titled \"Dental Implants\" with two generic paragraphs and a stock photo does not answer what an implant patient wants to know. They want to understand the process, how long treatment takes from consult to final teeth, whether you offer financing, and what the first visit involves.",
+      },
+      {
+        type: "paragraph",
+        text: "You do not have to publish exact fees. Many practices don't. But a page that explains the steps and tells the patient how to start keeps them reading instead of leaving to find answers on a competitor's site.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: read your implant page as a patient would. Does it answer \"what happens next, and how do I start?\"",
+      },
+      { type: "heading", text: "4. There is no clear next step" },
+      {
+        type: "paragraph",
+        text: "Some homepages have five buttons, none of which says what happens after the click. Others have no button above the fold at all, just a slideshow.",
+      },
+      {
+        type: "paragraph",
+        text: "Pick one main action, such as \"Request a consultation\". Put it near the top of every treatment page and make sure it leads somewhere that works.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: on each treatment page, can you find the main button without scrolling?",
+      },
+      { type: "heading", text: "5. The contact form goes nowhere" },
+      {
+        type: "paragraph",
+        text: "This one is common and invisible. A form was set up years ago, the inbox it sends to changed, and nobody noticed. Patients fill it in, see \"Thank you\", and never hear back.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: submit your own contact form today and time how long it takes your team to see it. If it never arrives, you have found a leak.",
+      },
+      { type: "heading", text: "6. After hours, the site offers nothing" },
+      {
+        type: "paragraph",
+        text: "Your office closes at 5 or 6. Many patients research at 9 PM. If the only option on your site is \"call us during business hours\", every evening visitor has to remember to come back tomorrow, and some won't.",
+      },
+      {
+        type: "paragraph",
+        text: "At minimum, your site should show your hours clearly and let a patient leave a consultation request after closing. Add a line telling them when your team will reply, so they are not left guessing.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: visit your site after closing time. Can a new patient do anything other than wait?",
+      },
+      { type: "heading", text: "7. Outdated details and broken pages" },
+      {
+        type: "paragraph",
+        text: "Old staff photos, a dentist who left two years ago, a promotion that expired last spring, a \"Meet the team\" link that returns an error. Each one makes a patient wonder whether the practice still runs the way the site says. For a high-trust procedure like implants, that doubt can be enough to send them elsewhere.",
+      },
+      {
+        type: "paragraph",
+        text: "Check: click every link in your main menu on your phone. Fix or remove anything broken or out of date.",
+      },
+      { type: "heading", text: "Fix in place or rebuild?" },
+      {
+        type: "paragraph",
+        text: "Some of these are quick fixes. A tappable phone number or a working form can be sorted in an afternoon. Others point to a deeper problem. If the site is slow because of how it was built, or the layout falls apart on a phone, patching it often costs more time than starting over.",
+      },
+      {
+        type: "paragraph",
+        text: "A rebuild is worth considering when three or more of the checks above fail, or when the site was built before most of your patients started browsing on their phones. If three or more of these checks fail, we'll build you a free concept of a faster mobile homepage, so you can see the difference before deciding anything.",
+      },
+      { type: "heading", text: "A 10-minute self-audit" },
+      {
+        type: "paragraph",
+        text: "Do this on your phone, ideally in the evening:",
+      },
+      {
+        type: "paragraph",
+        text: "1. Tap your phone number. Does it dial?",
+      },
+      {
+        type: "paragraph",
+        text: "2. Load your homepage on mobile data. Does it feel slow?",
+      },
+      {
+        type: "paragraph",
+        text: "3. Open your implant page. Does it explain the process and the first step?",
+      },
+      {
+        type: "paragraph",
+        text: "4. Find the main button. Is it obvious, and does it work?",
+      },
+      {
+        type: "paragraph",
+        text: "5. Submit your own form. Does your team receive it?",
+      },
+      {
+        type: "paragraph",
+        text: "6. Look for your hours. Can a patient leave a request after closing?",
+      },
+      {
+        type: "paragraph",
+        text: "7. Click every menu link. Is anything broken or out of date?",
+      },
+      {
+        type: "paragraph",
+        text: "Each \"no\" is a patient you may be losing without knowing it.",
+      },
+      { type: "heading", text: "See what a fixed site looks like" },
+      {
+        type: "paragraph",
+        text: "Want to see what your practice site could look like with these problems fixed? Message us for a demo.",
+      },
+    ],
+  },
+  {
     slug: "difference-between-building-fast-and-building-right",
     title: "The Difference Between Building Fast and Building Right",
     excerpt:
